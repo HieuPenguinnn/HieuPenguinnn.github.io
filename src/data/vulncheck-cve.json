@@ -2125,6 +2125,54 @@
  },
  {
   "cves": [
+   "CVE-2026-130591"
+  ],
+  "id": "CVE-2026-130591",
+  "title": "53AIHub before 0.5.5 Missing Authentication via File Preview Endpoints",
+  "vendor": "53AI",
+  "product": "53AIHub",
+  "repo": "https://github.com/53AI/53AIHub/issues/106",
+  "cwes": [
+   "306"
+  ],
+  "category": "Missing Authentication",
+  "severity": "high",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/53aihub-unauth-cross-tenant-file-preview-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-133172"
+  ],
+  "id": "CVE-2026-133172",
+  "title": "Cozy Cloud cozy-stack 1.6.62 before 1.6.69 Authorization Bypass via Shared-Drive Move",
+  "vendor": "Cozy Cloud",
+  "product": "cozy-stack",
+  "repo": "https://github.com/linagora/cozy-stack/pull/5179",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "high",
+  "writeup": "https://hackmd.io/@hieund/cozy-stack-shared-drive-move-cross-instance-authz-bypass"
+ },
+ {
+  "cves": [
+   "CVE-2026-141311"
+  ],
+  "id": "CVE-2026-141311",
+  "title": "Zr.Admin.NET before 4.0.0 Path Traversal via UploadFile fileName and fileDir",
+  "vendor": "izhaorui",
+  "product": "Zr.Admin.NET",
+  "repo": "https://github.com/izhaorui/Zr.Admin.NET/issues/25",
+  "cwes": [
+   "22"
+  ],
+  "category": "Path Traversal",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
    "CVE-2026-108696"
   ],
   "id": "CVE-2026-108696",
@@ -4203,6 +4251,390 @@
  },
  {
   "cves": [
+   "CVE-2026-129131"
+  ],
+  "id": "CVE-2026-129131",
+  "title": "Gameyfin before 2.6.2 Missing Authorization in Hilla Endpoints",
+  "vendor": "gameyfin",
+  "product": "gameyfin",
+  "repo": "https://github.com/gameyfin/gameyfin/issues/1017",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-129467"
+  ],
+  "id": "CVE-2026-129467",
+  "title": "GeoPulse 1.5.0 through 2.3.0 IDOR via Geocoding Place-Details Endpoint",
+  "vendor": "tess1o",
+  "product": "GeoPulse",
+  "repo": "https://github.com/tess1o/geopulse/issues/672",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/geopulse-geocoding-place-details-cross-user-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-129468"
+  ],
+  "id": "CVE-2026-129468",
+  "title": "Netcccyun dnsmgr 2.18 before 2.22 Missing Authorization via get_domain_default_line",
+  "vendor": "netcccyun",
+  "product": "dnsmgr",
+  "repo": "https://github.com/netcccyun/dnsmgr/issues/580",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/dnsmgr-cloudflare-default-line-missing-authz-cross-tenant-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-129469"
+  ],
+  "id": "CVE-2026-129469",
+  "title": "Course-tencent-cloud before 2.0.2 IDOR via /api/refund/confirm",
+  "vendor": "xiaochong0302",
+  "product": "course-tencent-cloud",
+  "repo": "https://github.com/xiaochong0302/course-tencent-cloud/issues/38",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/course-tencent-cloud-refund-confirm-missing-owner-check-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-129862"
+  ],
+  "id": "CVE-2026-129862",
+  "title": "Koillection before 1.8.6 Information Disclosure via Shared Search Autocomplete Endpoint",
+  "vendor": "benjaminjonard",
+  "product": "Koillection",
+  "repo": "https://github.com/benjaminjonard/koillection/commit/9832200ffac26308615f05a47bded34681ac2bf6",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/koillection-autocomplete-final-visibility-leak"
+ },
+ {
+  "cves": [
+   "CVE-2026-129863"
+  ],
+  "id": "CVE-2026-129863",
+  "title": "GitBucket through 4.48.0 Incorrect Authorization via Pull Request API Endpoints",
+  "vendor": "GitBucket",
+  "product": "GitBucket",
+  "repo": "https://github.com/gitbucket/gitbucket/issues/4179",
+  "cwes": [
+   "863"
+  ],
+  "category": "Incorrect Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/gitbucket-pr-api-missing-write-authz"
+ },
+ {
+  "cves": [
+   "CVE-2026-129865"
+  ],
+  "id": "CVE-2026-129865",
+  "title": "Dinky through 1.2.5 SSRF and File Read via testConnect Endpoint",
+  "vendor": "DataLinkDC",
+  "product": "Dinky",
+  "repo": "https://github.com/DataLinkDC/dinky/pull/4621",
+  "cwes": [
+   "918"
+  ],
+  "category": "SSRF",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/dinky-datasource-testconnect-missing-authz-jdbc-ssrf-file-read"
+ },
+ {
+  "cves": [
+   "CVE-2026-129866"
+  ],
+  "id": "CVE-2026-129866",
+  "title": "Dinky through 1.2.5 Missing Authorization via clusterConfiguration List Endpoints",
+  "vendor": "DataLinkDC",
+  "product": "Dinky",
+  "repo": "https://github.com/DataLinkDC/dinky/pull/4621",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/dinky-datasource-testconnect-missing-authz-jdbc-ssrf-file-read"
+ },
+ {
+  "cves": [
+   "CVE-2026-133173"
+  ],
+  "id": "CVE-2026-133173",
+  "title": "WatchAlert 2.0.0 through 3.9.20 Cross-Tenant IDOR via dataSourceGet API",
+  "vendor": "opsre",
+  "product": "WatchAlert",
+  "repo": "https://github.com/opsre/WatchAlert/issues/268",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/watchalert-cross-tenant-datasource-credential-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-133174"
+  ],
+  "id": "CVE-2026-133174",
+  "title": "HotGo 2.18.6 through 2.19.0 Missing Authorization via pullMessages Endpoint",
+  "vendor": "bufanyun",
+  "product": "HotGo",
+  "repo": "https://github.com/bufanyun/hotgo/issues/238",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/hotgo-notice-pullmessages-cross-admin-private-letter-disclosure"
+ },
+ {
+  "cves": [
+   "CVE-2026-135213"
+  ],
+  "id": "CVE-2026-135213",
+  "title": "Worklenz before 3.4.3 Cross-Tenant IDOR via Task Activity Logs Endpoint",
+  "vendor": "Worklenz",
+  "product": "worklenz",
+  "repo": "https://github.com/Worklenz/worklenz/issues/684",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-137573"
+  ],
+  "id": "CVE-2026-137573",
+  "title": "KodeRover Zadig before 5.1.0 Missing Authorization in Aslan Kubernetes Resource Handlers",
+  "vendor": "KodeRover",
+  "product": "Zadig",
+  "repo": "https://github.com/koderover/zadig/issues/5038",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/zadig-kube-cluster-resource-missing-authz"
+ },
+ {
+  "cves": [
+   "CVE-2026-138122"
+  ],
+  "id": "CVE-2026-138122",
+  "title": "ClassroomIO through 1.0.0 IDOR via Course Newsfeed API Routes",
+  "vendor": "ClassroomIO",
+  "product": "ClassroomIO",
+  "repo": "https://github.com/classroomio/classroomio/issues/1551",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/classroomio-course-newsfeed-cross-org-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-138149"
+  ],
+  "id": "CVE-2026-138149",
+  "title": "FeatBit before 6.1.3 Authorization Bypass via SegmentController Segment Read Endpoints",
+  "vendor": "FeatBit",
+  "product": "FeatBit",
+  "repo": "https://github.com/featbit/featbit/issues/1049",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-139875"
+  ],
+  "id": "CVE-2026-139875",
+  "title": "MonitoRSS before 7.5.1 Authorization Bypass via Clone Connection Endpoint",
+  "vendor": "synzen",
+  "product": "MonitoRSS",
+  "repo": "https://github.com/synzen/MonitoRSS/security/advisories/GHSA-5cg6-7fm3-6f26",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/monitorss-clone-connection-missing-target-feed-ownership-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-139883"
+  ],
+  "id": "CVE-2026-139883",
+  "title": "PriceBuddy before 1.0.59 Missing Authorization via POST /admin/products/{product}/fetch",
+  "vendor": "jez500",
+  "product": "PriceBuddy",
+  "repo": "https://github.com/jez500/pricebuddy/issues/254",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/pricebuddy-product-fetch-missing-authorization"
+ },
+ {
+  "cves": [
+   "CVE-2026-141308"
+  ],
+  "id": "CVE-2026-141308",
+  "title": "BeikeShop 1.5.6.6 through 2.0.0.32 IDOR via Wintopay Payment Route",
+  "vendor": "beikeshop",
+  "product": "beikeshop",
+  "repo": "https://github.com/beikeshop/beikeshop/issues/141",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-141309"
+  ],
+  "id": "CVE-2026-141309",
+  "title": "ZenTao PMS through 22.7 Missing Authorization via bug::edit",
+  "vendor": "easysoft",
+  "product": "zentaopms",
+  "repo": "https://github.com/easysoft/zentaopms/issues/226",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-141310"
+  ],
+  "id": "CVE-2026-141310",
+  "title": "ZenTao PMS through 22.7 Missing Authorization via bug::view",
+  "vendor": "easysoft",
+  "product": "zentaopms",
+  "repo": "https://github.com/easysoft/zentaopms/issues/226",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-141312"
+  ],
+  "id": "CVE-2026-141312",
+  "title": "Zr.Admin.NET through 4.0.0 Missing Authorization in GetExcludeUsers and Role GetInfo",
+  "vendor": "izhaorui",
+  "product": "Zr.Admin.NET",
+  "repo": "https://github.com/izhaorui/Zr.Admin.NET/issues/26",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-144584"
+  ],
+  "id": "CVE-2026-144584",
+  "title": "Veops CMDB through 2.6.2 Missing Authorization via CIPasswordView Password Endpoint",
+  "vendor": "Veops",
+  "product": "CMDB",
+  "repo": "https://github.com/veops/cmdb/blob/v2.6.2/cmdb-api/api/views/cmdb/ci.py#L250-L254",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/veops-cmdb-ci-password-read-missing-authz"
+ },
+ {
+  "cves": [
+   "CVE-2026-144585"
+  ],
+  "id": "CVE-2026-144585",
+  "title": "Veops CMDB through 2.6.2 Missing Authorization via id-less PUT /ci",
+  "vendor": "Veops",
+  "product": "CMDB",
+  "repo": "https://github.com/veops/cmdb/blob/v2.6.2/cmdb-api/api/views/cmdb/ci.py#L97-L118",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/veops-cmdb-ci-put-missing-authz-cross-type-overwrite"
+ },
+ {
+  "cves": [
+   "CVE-2026-144608"
+  ],
+  "id": "CVE-2026-144608",
+  "title": "fuint through commit 567e2c8 IDOR via /clientApi/userCouponApi/detail",
+  "vendor": "fushengqian",
+  "product": "fuint",
+  "repo": "https://github.com/fushengqian/fuint/blob/567e2c872fea81859d8a0bfcbc92342498ab6ff0/fuint-application/src/main/java/com/fuint/module/clientApi/controller/ClientUserCouponController.java#L99-L116",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/fuint-usercoupon-detail-cross-merchant-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-144609"
+  ],
+  "id": "CVE-2026-144609",
+  "title": "fuint through commit 567e2c8 Cross-Merchant IDOR via /backendApi/member/info",
+  "vendor": "fushengqian",
+  "product": "fuint",
+  "repo": "https://github.com/fushengqian/fuint/blob/567e2c872fea81859d8a0bfcbc92342498ab6ff0/fuint-application/src/main/java/com/fuint/module/backendApi/controller/member/BackendMemberController.java#L250-L278",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/fuint-backend-cross-merchant-member-order-idor"
+ },
+ {
+  "cves": [
    "CVE-2026-110232"
   ],
   "id": "CVE-2026-110232",
@@ -4344,6 +4776,22 @@
   "category": "IDOR",
   "severity": "low",
   "writeup": "https://hackmd.io/@hieund/meteroid-cross-tenant-apitoken-hash-and-coupon-status-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-144610"
+  ],
+  "id": "CVE-2026-144610",
+  "title": "fuint through commit 567e2c8 Cross-Merchant IDOR via /backendApi/order/info",
+  "vendor": "fushengqian",
+  "product": "fuint",
+  "repo": "https://github.com/fushengqian/fuint/blob/567e2c872fea81859d8a0bfcbc92342498ab6ff0/fuint-application/src/main/java/com/fuint/module/backendApi/controller/order/BackendOrderController.java#L147-L163",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "low",
+  "writeup": "https://hackmd.io/@hieund/fuint-backend-cross-merchant-member-order-idor"
  },
  {
   "cves": [
