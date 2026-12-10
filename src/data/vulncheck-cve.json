@@ -2173,6 +2173,118 @@
  },
  {
   "cves": [
+   "CVE-2026-145558"
+  ],
+  "id": "CVE-2026-145558",
+  "title": "WuKongIM 2.0.8-20241129 through 2.2.5-20260422 Manager API Authentication Bypass via Default JWT Secret",
+  "vendor": "WuKongIM",
+  "product": "WuKongIM",
+  "repo": "https://github.com/WuKongIM/WuKongIM/issues/1051",
+  "cwes": [
+   "1394"
+  ],
+  "category": "Authentication Bypass",
+  "severity": "high",
+  "writeup": "https://hackmd.io/@hieund/wukongim-default-jwt-secret-manager-api-auth-bypass"
+ },
+ {
+  "cves": [
+   "CVE-2026-145604"
+  ],
+  "id": "CVE-2026-145604",
+  "title": "Mission Control 2.1.0 before 2.4.0 Cross-Agent Authorization Bypass via Agent Routes",
+  "vendor": "builderz-labs",
+  "product": "Mission Control",
+  "repo": "https://github.com/builderz-labs/mission-control/security/advisories/GHSA-m853-89x5-hc89",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-145815"
+  ],
+  "id": "CVE-2026-145815",
+  "title": "xxl-job through 3.5.0 Missing Authorization via /jobinfo/update",
+  "vendor": "xuxueli",
+  "product": "xxl-job",
+  "repo": "https://github.com/xuxueli/xxl-job/blob/3.5.0/xxl-job-admin/src/main/java/com/xxl/job/admin/business/controller/JobInfoController.java#L109-L117",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149069"
+  ],
+  "id": "CVE-2026-149069",
+  "title": "Openship through 3.0 Missing Authorization via User Delete GraphQL Mutation",
+  "vendor": "openshiporg",
+  "product": "openship",
+  "repo": "https://github.com/openshiporg/openship/issues/37",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149095"
+  ],
+  "id": "CVE-2026-149095",
+  "title": "YiShaAdmin through 3.1 Unauthenticated Arbitrary File Deletion via DeleteFile",
+  "vendor": "liukuo362573",
+  "product": "YiShaAdmin",
+  "repo": "https://github.com/liukuo362573/YiShaAdmin/issues/178",
+  "cwes": [
+   "22"
+  ],
+  "category": "Path Traversal",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149098"
+  ],
+  "id": "CVE-2026-149098",
+  "title": "ButterBase through 0.2.0 Cross-Tenant Integration Access via Control API Routes",
+  "vendor": "butterbase-ai",
+  "product": "ButterBase",
+  "repo": "https://github.com/butterbase-ai/butterbase/issues/204",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149105"
+  ],
+  "id": "CVE-2026-149105",
+  "title": "Lakasir before 1.2.0 Missing Authentication via Report Generate Routes",
+  "vendor": "lakasir",
+  "product": "Lakasir",
+  "repo": "https://github.com/lakasir/lakasir/commit/d2d46dfd62051c515bea110dba7e6d3b0f819de6",
+  "cwes": [
+   "306"
+  ],
+  "category": "Missing Authentication",
+  "severity": "high",
+  "writeup": ""
+ },
+ {
+  "cves": [
    "CVE-2026-108696"
   ],
   "id": "CVE-2026-108696",
@@ -4635,6 +4747,262 @@
  },
  {
   "cves": [
+   "CVE-2026-147506"
+  ],
+  "id": "CVE-2026-147506",
+  "title": "Yunion Cloudpods through 4.1.0-rc.4 IDOR via Cloudproxy Forward Proxy Endpoint",
+  "vendor": "Yunion",
+  "product": "Cloudpods",
+  "repo": "https://github.com/yunionio/cloudpods/issues/25958",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/cloudpods-cloudproxy-forward-cross-project-endpoint-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-147507"
+  ],
+  "id": "CVE-2026-147507",
+  "title": "Friendica through 2026.05-1 Information Disclosure via /photo Module",
+  "vendor": "Friendica",
+  "product": "Friendica",
+  "repo": "https://github.com/friendica/friendica/issues/16605",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/friendica-photo-module-cross-user-private-post-media-link-disclosure-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-147508"
+  ],
+  "id": "CVE-2026-147508",
+  "title": "Trudesk through 1.2.11 Missing Authorization via GET /api/v2/groups?type=all",
+  "vendor": "polonel",
+  "product": "trudesk",
+  "repo": "https://github.com/polonel/trudesk/issues/767",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieund/trudesk-v2-groups-all-member-directory-disclosure"
+ },
+ {
+  "cves": [
+   "CVE-2026-147509"
+  ],
+  "id": "CVE-2026-147509",
+  "title": "Cloudpods through 4.1.0-rc.4 Cross-Project Network IDOR via PerformAttachnetwork",
+  "vendor": "Yunion",
+  "product": "Cloudpods",
+  "repo": "https://github.com/yunionio/cloudpods/issues/25959",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": "https://hackmd.io/@hieuPenguinnn/cloudpods-guest-attachnetwork-cross-project-network-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-149070"
+  ],
+  "id": "CVE-2026-149070",
+  "title": "ONLYOFFICE Community Server through 12.9.1 Incorrect Authorization via Project Delete API",
+  "vendor": "ONLYOFFICE",
+  "product": "Community Server",
+  "repo": "https://github.com/ONLYOFFICE/CommunityServer/issues/560",
+  "cwes": [
+   "863"
+  ],
+  "category": "Incorrect Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149071"
+  ],
+  "id": "CVE-2026-149071",
+  "title": "madong-admin-saas before 5.2.1 Incorrect Authorization via switch-tenant Endpoint",
+  "vendor": "madong-code",
+  "product": "madong-admin-saas",
+  "repo": "https://github.com/madong-code/madong-admin-saas/issues/5",
+  "cwes": [
+   "863"
+  ],
+  "category": "Incorrect Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149072"
+  ],
+  "id": "CVE-2026-149072",
+  "title": "madong-admin before 5.1.6 Authorization Bypass via Notification Message ID",
+  "vendor": "madong-code",
+  "product": "madong-admin",
+  "repo": "https://github.com/madong-code/madong-admin/issues/2",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149094"
+  ],
+  "id": "CVE-2026-149094",
+  "title": "CourseLit 0.71.0 before 0.74.5 Path Traversal via SCORM Content Route",
+  "vendor": "CodeLit",
+  "product": "CourseLit",
+  "repo": "https://github.com/codelitdev/courselit/security/advisories/GHSA-qjmf-m4m4-vpg8",
+  "cwes": [
+   "22"
+  ],
+  "category": "Path Traversal",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149096"
+  ],
+  "id": "CVE-2026-149096",
+  "title": "OpenIM Server through 3.8.3-patch.18 Authorization Bypass via pull_msg_by_seq",
+  "vendor": "OpenIMSDK",
+  "product": "OpenIM Server",
+  "repo": "https://github.com/openimsdk/open-im-server/issues/3826",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149097"
+  ],
+  "id": "CVE-2026-149097",
+  "title": "OpenIM Server through 3.8.3-patch.18 Cross-User Read State Manipulation via Read Receipt APIs",
+  "vendor": "OpenIMSDK",
+  "product": "OpenIM Server",
+  "repo": "https://github.com/openimsdk/open-im-server/issues/3826",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149099"
+  ],
+  "id": "CVE-2026-149099",
+  "title": "EduSoho before 25.4.2 IDOR via answer_records API",
+  "vendor": "Hangzhou Kuozhi Network Technology Co., Ltd.",
+  "product": "EduSoho",
+  "repo": "https://github.com/edusoho/edusoho/issues/232",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149100"
+  ],
+  "id": "CVE-2026-149100",
+  "title": "Lowcoder through 3.0.0 Authorization Bypass via Datasource Structure Endpoint",
+  "vendor": "lowcoder-org",
+  "product": "Lowcoder",
+  "repo": "https://github.com/lowcoder-org/lowcoder/issues/2199",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149102"
+  ],
+  "id": "CVE-2026-149102",
+  "title": "MetaMCP through 2.4.22 Authorization Bypass via apiKeys.create User ID",
+  "vendor": "metatool-ai",
+  "product": "MetaMCP",
+  "repo": "https://github.com/metatool-ai/metamcp/issues/387",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149104"
+  ],
+  "id": "CVE-2026-149104",
+  "title": "MetaMCP through 2.4.22 Missing Authorization via Global Server Log Read and Clear",
+  "vendor": "metatool-ai",
+  "product": "MetaMCP",
+  "repo": "https://github.com/metatool-ai/metamcp/issues/387",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149143"
+  ],
+  "id": "CVE-2026-149143",
+  "title": "Docspell 0.35.0 through 0.43.0 Authorization Bypass via downloadAll File Endpoint",
+  "vendor": "eikek",
+  "product": "docspell",
+  "repo": "https://github.com/eikek/docspell/issues/3371",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-76032"
+  ],
+  "id": "CVE-2026-76032",
+  "title": "Pydio Cells through 4.4.18 and 5.x before 5.1.2 Missing Authorization in Share Link Handler",
+  "vendor": "pydio",
+  "product": "cells",
+  "repo": "https://github.com/pydio/cells/issues/981",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "medium",
+  "writeup": ""
+ },
+ {
+  "cves": [
    "CVE-2026-110232"
   ],
   "id": "CVE-2026-110232",
@@ -4792,6 +5160,38 @@
   "category": "IDOR",
   "severity": "low",
   "writeup": "https://hackmd.io/@hieund/fuint-backend-cross-merchant-member-order-idor"
+ },
+ {
+  "cves": [
+   "CVE-2026-149101"
+  ],
+  "id": "CVE-2026-149101",
+  "title": "GrandNode 2 through 2.4.1 Missing Authorization via Order EditUserFields",
+  "vendor": "grandnode",
+  "product": "GrandNode 2",
+  "repo": "https://github.com/grandnode/grandnode2/pull/1104",
+  "cwes": [
+   "862"
+  ],
+  "category": "Missing Authorization",
+  "severity": "low",
+  "writeup": ""
+ },
+ {
+  "cves": [
+   "CVE-2026-149103"
+  ],
+  "id": "CVE-2026-149103",
+  "title": "MetaMCP through 2.4.22 Insecure Direct Object Reference via tools.getByMcpServerUuid",
+  "vendor": "metatool-ai",
+  "product": "MetaMCP",
+  "repo": "https://github.com/metatool-ai/metamcp/issues/387",
+  "cwes": [
+   "639"
+  ],
+  "category": "IDOR",
+  "severity": "low",
+  "writeup": ""
  },
  {
   "cves": [
