@@ -1,0 +1,129 @@
+#penguin-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  overflow: hidden;
+  pointer-events: none;
+}
+#penguin-overlay[hidden] { display: none; }
+
+#penguin {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(64px, 100vw);
+  height: min(64px, 100vh);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  touch-action: none;
+  /* Only the painted penguin (its SVG) is interactive, so the transparent
+     corners of this 64px box never intercept clicks on the blog beneath. */
+  pointer-events: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  will-change: transform;
+}
+#penguin[data-night] { --step: .53s; }
+#penguin-toggle > * { pointer-events: none; }
+#penguin:focus-visible, #penguin-toggle:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: -2px;
+  border-radius: 12px;
+}
+#penguin-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: 50% 90%;
+  /* The SVG root box must not be a hit target (its transparent corners would
+     otherwise block clicks on the blog). Only the drawn child shapes below are
+     interactive, so clicks land on the penguin and fall through everywhere else. */
+  pointer-events: none;
+  touch-action: none;
+}
+#penguin-art * {
+  pointer-events: visiblePainted;
+  cursor: grab;
+}
+#penguin-art:active * { cursor: grabbing; }
+#penguin .penguin-wing {
+  transform-box: fill-box;
+  transform-origin: 50% 12%;
+}
+#penguin .penguin-wing:first-child { --swing: 12deg; }
+#penguin .penguin-wing:nth-child(2) { --swing: -12deg; }
+#penguin[data-state="roll"] #penguin-art { transform-origin: center; }
+#penguin[data-state="walk"] #penguin-art {
+  animation: penguin-step var(--step, .38s) ease-in-out infinite alternate;
+}
+#penguin[data-state="walk"] .penguin-feet ellipse {
+  animation: penguin-foot var(--step, .38s) ease-in-out infinite alternate;
+}
+#penguin[data-state="walk"] .penguin-feet ellipse:last-child {
+  animation-direction: alternate-reverse;
+}
+#penguin[data-state="walk"] .penguin-wing {
+  animation: penguin-swing var(--step, .38s) ease-in-out infinite alternate;
+}
+#penguin[data-flap] .penguin-wing,
+#penguin[data-state="jump"] .penguin-wing {
+  animation: penguin-flap .14s ease-in-out infinite alternate;
+}
+@keyframes penguin-step {
+  from { transform: translateY(-.5px) rotate(-3deg); }
+  50% { transform: translateY(-2px); }
+  to { transform: translateY(-.5px) rotate(3deg); }
+}
+@keyframes penguin-foot { to { transform: translate(1px, -2.5px); } }
+@keyframes penguin-swing { to { transform: rotate(var(--swing)); } }
+@keyframes penguin-flap { to { transform: rotate(calc(var(--swing) * 4)); } }
+
+#penguin:not([data-night]) .penguin-cap,
+#penguin:not([data-state="doze"]) .penguin-sleep,
+#penguin[data-state="doze"] .penguin-eyes,
+#penguin:not([data-state="flag"]) .penguin-flag { display: none; }
+#penguin .penguin-z {
+  animation: penguin-dream 1.6s ease-out infinite;
+}
+@keyframes penguin-dream {
+  from { opacity: 0; transform: translate(-2px, 4px); }
+  30% { opacity: 1; }
+  to { opacity: 0; transform: translate(2px, -3px); }
+}
+#penguin .penguin-flag {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: penguin-plant 3s ease both;
+}
+#penguin .penguin-face { transition: transform .25s; }
+#penguin[data-state="flag"] .penguin-face { transform: translate(2px, -1px); }
+@keyframes penguin-plant {
+  0%, 100% { opacity: 0; transform: translateY(-8px) rotate(16deg); }
+  15%, 85% { opacity: 1; transform: none; }
+}
+
+#penguin-toggle {
+  position: fixed;
+  z-index: 46;
+  bottom: max(8px, env(safe-area-inset-bottom));
+  left: max(8px, env(safe-area-inset-left));
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #7993a8;
+  border-radius: 50%;
+  background: #182c40;
+  color: #e5f4ff;
+  pointer-events: auto;
+  cursor: pointer;
+}
+#penguin-toggle svg { width: 17px; height: 17px; }
+#penguin-toggle[aria-pressed="false"] .penguin-hide-mark { display: none; }
+
+/* Keep the blog's modal controls above the mascot's separate stacking context. */
+html:has(#search-modal[aria-hidden="false"], #sidebar-drawer:not([inert])) :is(#penguin-overlay, #penguin-toggle) {
+  visibility: hidden;
+}

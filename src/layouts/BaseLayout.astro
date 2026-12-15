@@ -28,6 +28,7 @@ const pageTitle = title ? `${title} - ${SITE_TITLE}` : SITE_TITLE;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/penguin.css">
     <meta name="generator" content={Astro.generator} />
 
     <title>{pageTitle}</title>
@@ -139,5 +140,6 @@ const pageTitle = title ? `${title} - ${SITE_TITLE}` : SITE_TITLE;
       initCopyButtons();
       document.addEventListener('astro:after-swap', initCopyButtons);
     </script>
+    <script is:inline src="/penguin.js"></script>
   </body>
 </html>
